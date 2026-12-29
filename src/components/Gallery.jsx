@@ -19,7 +19,7 @@ export default function Gallery() {
         <SectionHeading eyebrow="Gallery" title="Our team at work">
           Real photographs of our cleaners in uniform, caring for homes and workplaces across the city.
         </SectionHeading>
-        <div className="grid auto-rows-[220px] grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid auto-rows-[160px] sm:auto-rows-[220px] grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {PHOTOS.map((p) => (
             <figure key={p.src} className={`group relative overflow-hidden rounded-3xl bg-white ${p.wide ? 'sm:col-span-2 lg:row-span-2' : ''}`}>
               <img

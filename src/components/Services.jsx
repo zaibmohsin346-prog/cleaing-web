@@ -44,7 +44,7 @@ export default function Services() {
           {SERVICES.map((s, i) => (
             <article
               key={s.title}
-              className="group relative isolate flex min-h-[260px] flex-col justify-between overflow-hidden rounded-3xl bg-[#010008] p-7 text-white shadow-sm transition duration-500 hover:-translate-y-1 hover:shadow-md"
+              className="group relative isolate flex min-h-[200px] sm:min-h-[260px] flex-col justify-between overflow-hidden rounded-3xl bg-[#010008] p-5 sm:p-7 text-white shadow-sm transition duration-500 hover:-translate-y-1 hover:shadow-md"
             >
               {s.img && (
                 <img
