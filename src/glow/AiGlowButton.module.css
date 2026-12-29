@@ -1,0 +1,44 @@
+.compactBox {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.fullBox {
+  position: fixed;
+  inset: 0;
+}
+
+.smoke {
+  position: absolute;
+  left: calc(-1 * var(--smoke-margin));
+  top: calc(-1 * var(--smoke-margin));
+  width: calc(var(--stage) + 2 * var(--smoke-margin));
+  height: calc(var(--stage) + 2 * var(--smoke-margin));
+  filter: blur(var(--smoke-blur));
+}
+
+/* the header's compact button has no smoke behind it */
+.hidden {
+  display: none;
+}
+
+.light {
+  position: absolute;
+  left: var(--light-x);
+  top: var(--light-y);
+  width: var(--light-width);
+  height: var(--light-height);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.fill {
+  position: absolute;
+  left: var(--button-x);
+  top: var(--button-y);
+  width: var(--button-width);
+  height: var(--button-height);
+  border-radius: var(--button-radius);
+  background: var(--button-fill);
+}

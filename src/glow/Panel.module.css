@@ -1,0 +1,124 @@
+.panel {
+  position: absolute;
+  left: var(--panel-x);
+  top: var(--panel-y);
+  width: var(--panel-width);
+  height: var(--panel-height);
+  border: var(--panel-edge-width) solid transparent;
+  border-radius: var(--panel-radius);
+  background:
+    var(--panel-corner-sheen) padding-box,
+    var(--panel-sheen) padding-box,
+    linear-gradient(var(--panel-base), var(--panel-base)) padding-box,
+    var(--panel-edge) border-box;
+  background-origin: border-box;
+  box-shadow: var(--panel-shadow);
+}
+
+.content,
+.texts {
+  position: absolute;
+  inset: 0;
+  mask-image: var(--content-fade);
+}
+
+.texts {
+  mask-image: var(--text-fade);
+}
+
+.divider {
+  position: absolute;
+  left: 0;
+  top: var(--divider-y);
+  width: calc(var(--panel-x) + var(--panel-width) - 2px);
+  height: var(--divider-height);
+  background: var(--divider);
+}
+
+.select {
+  position: absolute;
+  left: var(--select-x);
+  top: var(--select-y);
+  width: var(--select-width);
+  height: var(--select-height);
+  border: var(--select-edge);
+  border-radius: var(--select-radius);
+  background: var(--select-fill);
+}
+
+.icons {
+  position: absolute;
+  inset: -2px;
+  width: var(--select-width);
+  height: var(--select-height);
+  fill: none;
+  stroke: var(--select-icon);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.period {
+  position: absolute;
+  left: calc(var(--select-text-x) - var(--select-x) - 2px);
+  top: calc(var(--select-text-y) - var(--select-y) - 2px - var(--baseline) * var(--select-size));
+  font-family: var(--glow-sans);
+  font-size: var(--select-size);
+  font-weight: var(--select-weight);
+  line-height: 1;
+  white-space: nowrap;
+  letter-spacing: var(--select-tracking);
+  color: var(--select-color);
+}
+
+.card,
+.cardText {
+  position: absolute;
+  left: calc(var(--card-x) + var(--i) * (var(--card-width) + var(--card-gap)));
+  top: var(--card-y);
+  width: var(--card-width);
+  height: var(--card-height);
+}
+
+.card {
+  border: 2px solid transparent;
+  border-radius: var(--card-radius);
+  background:
+    var(--card-fill) padding-box,
+    linear-gradient(var(--card-edge), var(--card-edge-low) 160px) border-box;
+}
+
+.cardLabel,
+.cardValue,
+.cardDelta {
+  position: absolute;
+  left: var(--card-pad);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.cardLabel {
+  top: calc(var(--card-label-y) - var(--card-y) - var(--baseline) * var(--card-label-size));
+  font-family: var(--glow-sans);
+  font-size: var(--card-label-size);
+  font-weight: var(--card-label-weight);
+  letter-spacing: var(--card-label-tracking);
+  color: var(--card-label-color);
+}
+
+.cardValue {
+  top: calc(var(--card-value-y) - var(--card-y) - var(--baseline) * var(--card-value-size));
+  font-family: var(--glow-sans);
+  font-size: var(--card-value-size);
+  font-weight: var(--card-value-weight);
+  letter-spacing: var(--card-value-tracking);
+  color: var(--card-value-color);
+}
+
+.cardDelta {
+  top: calc(var(--card-delta-y) - var(--card-y) - var(--baseline) * var(--card-delta-size));
+  font-family: var(--glow-mono);
+  font-size: var(--card-delta-size);
+  font-weight: var(--card-delta-weight);
+  color: var(--card-delta-color);
+}

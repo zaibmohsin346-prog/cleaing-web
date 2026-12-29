@@ -1,0 +1,98 @@
+/* Every static design value for the AI glow button, scoped to .glow so it never touches the site's own styles.
+   Sizes are stage px: the 1080 × 1080 stage is scaled as a whole. */
+.glow {
+  --stage: 1080px;
+  --page: #000;
+  --smoke-blur: 12px;
+  --smoke-margin: 64px;
+  --glow-sans: "Instrument Sans", sans-serif;
+  --glow-mono: "Geist Mono", monospace;
+  --baseline: 0.86;
+
+  --panel-x: -400px;
+  --panel-y: 432px;
+  --panel-width: 1176px;
+  --panel-height: 1100px;
+  --panel-radius: 48px;
+  --panel-edge-width: 2px;
+  --panel-edge: linear-gradient(90deg, rgba(255, 255, 255, 0.2) 400px, rgba(255, 255, 255, 0.36) 750px);
+  --panel-sheen: radial-gradient(
+    460px 440px at 800px -52px,
+    rgb(56 56 58) 0%,
+    rgb(56 56 58 / 0.5) 50%,
+    rgb(56 56 58 / 0.2) 78%,
+    rgb(56 56 58 / 0.06) 92%,
+    rgb(56 56 58 / 0) 100%
+  );
+  --panel-corner-sheen: radial-gradient(240px 260px at 1180px -12px, rgb(255 255 255 / 0.055), rgb(255 255 255 / 0));
+  --panel-base: #000;
+  --panel-shadow: 0 0 60px 6px rgba(0, 0, 0, 0.9);
+
+  --content-fade: linear-gradient(90deg, transparent 45px, #000 355px);
+  --text-fade: linear-gradient(90deg, rgb(0 0 0 / 0.1), #000 420px);
+
+  --divider-y: 645px;
+  --divider-height: 2px;
+  --divider: #131118;
+
+  --light-x: 240px;
+  --light-y: 380px;
+  --light-width: 600px;
+  --light-height: 320px;
+
+  --button-x: 363.5px;
+  --button-y: 490.4px;
+  --button-width: 353px;
+  --button-height: 99.2px;
+  --button-radius: 26px;
+  --button-fill: #010008;
+
+  --label-x: 458px;
+  --label-y: 553px;
+  --label-size: 34.3px;
+  --label-weight: 600;
+  --label-tracking: 0px;
+  --label-color: #dfd8e6;
+  --spark-big: #cdb9ef;
+  --spark-small: #a78de2;
+
+  --select-x: 384px;
+  --select-y: 707px;
+  --select-width: 335px;
+  --select-height: 76px;
+  --select-radius: 18px;
+  --select-fill: #010005;
+  --select-edge: 2px solid rgba(190, 170, 255, 0.11);
+  --select-text-x: 458px;
+  --select-text-y: 756px;
+  --select-size: 28.1px;
+  --select-weight: 600;
+  --select-tracking: 0.3px;
+  --select-color: #928e99;
+  --select-icon: #686374;
+
+  --card-y: 880px;
+  --card-width: 409px;
+  --card-height: 300px;
+  --card-radius: 27px;
+  --card-gap: 26px;
+  --card-x: 310px;
+  --card-fill: linear-gradient(#040406, #000002 80px);
+  --card-edge: rgba(255, 255, 255, 0.09);
+  --card-edge-low: rgba(255, 255, 255, 0.04);
+  --card-pad: 34px;
+  --card-label-y: 942px;
+  --card-label-size: 28.6px;
+  --card-label-weight: 500;
+  --card-label-tracking: -0.4px;
+  --card-label-color: #423e4a;
+  --card-value-y: 1021px;
+  --card-value-size: 57.6px;
+  --card-value-weight: 600;
+  --card-value-tracking: 2px;
+  --card-value-color: #504f53;
+  --card-delta-y: 1071px;
+  --card-delta-size: 24px;
+  --card-delta-weight: 400;
+  --card-delta-color: #1c2625;
+}
