@@ -10,7 +10,7 @@ export const BUSINESS = {
   phoneTel: '+971555124497',
   whatsappNumber: '971555124497',
   // Placeholders: replace before going live
-  email: '[EMAIL]',
+  email: 'Ch.faisal643151@gmail.com',
   openingHours: '24/7',
   // Set this to a form endpoint (e.g. Formspree) only after you approve a backend.
   // Leave empty to use the WhatsApp fallback.
