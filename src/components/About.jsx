@@ -21,7 +21,7 @@ export default function About() {
           src="/images/gallery-living-room.webp"
           alt="A bright Dubai living room with a view of the skyline, freshly cleaned"
           loading="lazy"
-          className="aspect-[4/5] w-full rounded-3xl object-cover shadow-sm"
+          className="aspect-[4/3] w-full rounded-3xl object-cover shadow-sm"
         />
       </div>
     </section>
