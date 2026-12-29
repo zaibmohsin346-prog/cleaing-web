@@ -12,7 +12,7 @@ const FAQS = [
 
 export default function FAQ() {
   return (
-    <section id="faq" className="bg-white/70 py-20 sm:py-28">
+    <section id="faq" className="bg-white/70 py-6 sm:py-8">
       <div className="mx-auto max-w-3xl px-5">
         <SectionHeading eyebrow="FAQ" title="Questions and answers" />
         <div className="space-y-3">

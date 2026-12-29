@@ -82,7 +82,7 @@ export default function QuoteForm() {
   const Err = ({ id }) => errors[id] ? <p id={`${id}-error`} className="mt-1.5 text-sm text-red-700">{errors[id]}</p> : null
 
   return (
-    <section id="quote" className="bg-ice/60 py-20 sm:py-28">
+    <section id="quote" className="bg-ice/60 py-6 sm:py-8">
       <div className="mx-auto grid max-w-6xl gap-12 px-5 lg:grid-cols-5">
         <div className="lg:col-span-2">
           <SectionHeading eyebrow="Get a quote" title="Tell us about your space" />

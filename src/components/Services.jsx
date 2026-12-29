@@ -35,16 +35,16 @@ const ICONS = {
 
 export default function Services() {
   return (
-    <section id="services" className="bg-white/70 py-20 sm:py-28">
+    <section id="services" className="bg-white/70 py-6 sm:py-8">
       <div className="mx-auto max-w-6xl px-5">
         <SectionHeading eyebrow="Services" title="Cleaning for every space">
           Choose the service that fits your home or workplace. Every booking starts with a quote, so you know what to expect.
         </SectionHeading>
-        <div className="grid gap-5 sm:grid-cols-2">
+        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map((s, i) => (
             <article
               key={s.title}
-              className="group relative isolate flex min-h-[340px] flex-col justify-between overflow-hidden rounded-3xl bg-[#010008] p-7 text-white shadow-sm transition duration-500 hover:-translate-y-1 hover:shadow-md"
+              className="group relative isolate flex min-h-[260px] flex-col justify-between overflow-hidden rounded-3xl bg-[#010008] p-7 text-white shadow-sm transition duration-500 hover:-translate-y-1 hover:shadow-md"
             >
               {s.img && (
                 <img

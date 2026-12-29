@@ -14,7 +14,7 @@ const PHOTOS = [
 
 export default function Gallery() {
   return (
-    <section id="gallery" className="bg-ice/60 py-20 sm:py-28">
+    <section id="gallery" className="bg-ice/60 py-6 sm:py-8">
       <div className="mx-auto max-w-6xl px-5">
         <SectionHeading eyebrow="Gallery" title="Our team at work">
           Real photographs of our cleaners in uniform, caring for homes and workplaces across the city.
