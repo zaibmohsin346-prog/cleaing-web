@@ -5,9 +5,7 @@ export default function Footer() {
     <footer id="contact" className="bg-navy text-sky-100">
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-16 md:grid-cols-3">
         <div>
-          <div className="inline-block rounded-2xl bg-white px-4 py-3">
-            <img src="/images/logo-wide.webp" alt={`${BUSINESS.name}, Elegant Way`} width="1200" height="296" className="h-auto w-64 max-w-none" />
-          </div>
+          <img src="/images/logo-wide-clear.webp" alt={`${BUSINESS.name}, Elegant Way`} width="1200" height="296" className="h-auto w-64 max-w-none" />
           <p className="mt-4 max-w-xs text-sm leading-relaxed">Professional cleaning for homes and workplaces across {BUSINESS.city}.</p>
         </div>
 
