@@ -67,7 +67,7 @@ export default function Services() {
               <div>
                 <h3 className="!font-sans text-3xl font-extrabold uppercase leading-[1.02] tracking-tight sm:text-4xl">{s.title}</h3>
                 <p className="mt-4 max-w-md leading-relaxed text-white/80">{s.desc}</p>
-                <a href="#quote" className="mt-6 inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 font-semibold text-navy transition hover:bg-sky-100 focus:outline-none focus-visible:ring-4 focus-visible:ring-sky-300">
+                <a href="#quote" className="glow-frame mt-6 inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 font-semibold text-navy transition hover:bg-sky-100 focus:outline-none focus-visible:ring-4 focus-visible:ring-sky-300">
                   Request a quote <span aria-hidden="true">→</span>
                 </a>
               </div>

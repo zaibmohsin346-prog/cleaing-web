@@ -13,7 +13,7 @@ export default function Hero() {
             Casa Fresca Cleaning provides careful, professional cleaning for apartments, villas, offices and move-in or move-out homes across Dubai.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <a href="#quote" className="inline-flex items-center justify-center rounded-full bg-navy px-6 py-3 font-semibold text-white transition hover:bg-navy-soft focus:outline-none focus-visible:ring-4 focus-visible:ring-sky-300">
+            <a href="#quote" className="glow-frame inline-flex items-center justify-center rounded-full bg-navy px-6 py-3 font-semibold text-white transition hover:bg-navy-soft focus:outline-none focus-visible:ring-4 focus-visible:ring-sky-300">
               Get a Quote
             </a>
             <WhatsAppButton label="Chat on WhatsApp" message="Hello Casa Fresca Cleaning, I would like to enquire about a cleaning service." />

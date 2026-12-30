@@ -8,7 +8,7 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-sky-100 bg-white/95 backdrop-blur">
       <nav aria-label="Main" className="mx-auto flex min-h-20 max-w-6xl items-center justify-between px-5 py-3">
-        <a href="#home" className="flex items-center" aria-label={`${BUSINESS.name}, home`}>
+        <a href="#home" className="glow-frame flex items-center rounded-2xl px-3 py-1" aria-label={`${BUSINESS.name}, home`}>
           <img src="/images/logo-wide-clear.webp" alt={`${BUSINESS.name}, Elegant Way`} width="1200" height="296" className="h-auto w-56 max-w-none sm:w-64" />
         </a>
 

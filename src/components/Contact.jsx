@@ -71,7 +71,7 @@ export default function Contact() {
             <p className="mt-3 text-navy-soft">Service area: {BUSINESS.city}</p>
             <a
               href="#quote"
-              className="mt-5 inline-flex w-full items-center justify-center rounded-full bg-navy px-6 py-3 font-semibold text-white transition hover:bg-navy-soft focus:outline-none focus-visible:ring-4 focus-visible:ring-sky-300"
+              className="glow-frame mt-5 inline-flex w-full items-center justify-center rounded-full bg-navy px-6 py-3 font-semibold text-white transition hover:bg-navy-soft focus:outline-none focus-visible:ring-4 focus-visible:ring-sky-300"
             >
               Request a quote
             </a>

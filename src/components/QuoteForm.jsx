@@ -145,7 +145,7 @@ export default function QuoteForm() {
             </div>
           </div>
 
-          <button type="submit" className="mt-6 w-full rounded-full bg-navy px-6 py-3.5 font-semibold text-white transition hover:bg-navy-soft focus:outline-none focus-visible:ring-4 focus-visible:ring-sky-300">
+          <button type="submit" className="glow-frame mt-6 w-full rounded-full bg-navy px-6 py-3.5 font-semibold text-white transition hover:bg-navy-soft focus:outline-none focus-visible:ring-4 focus-visible:ring-sky-300">
             Review my request
           </button>
 
