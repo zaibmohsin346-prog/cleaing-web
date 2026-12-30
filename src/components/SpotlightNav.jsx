@@ -60,21 +60,21 @@ export default function SpotlightNav({ links, mobile = false }) {
       aria-label="Main"
       className={
         mobile
-          ? 'relative flex w-full items-center gap-1 overflow-x-auto rounded-full bg-[#010008] p-1.5 shadow-sm ring-1 ring-white/10 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden'
-          : 'relative hidden items-center gap-1 rounded-full bg-[#010008] p-1.5 shadow-sm ring-1 ring-white/10 lg:flex'
+          ? 'relative flex w-full items-center gap-1 overflow-x-auto rounded-full bg-transparent p-1.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden'
+          : 'relative hidden items-center gap-1 rounded-full bg-transparent p-1.5 lg:flex'
       }
       onMouseLeave={() => setHover(null)}
     >
       {hoverBox && (
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute top-1.5 bottom-1.5 rounded-full bg-white/5 transition-[left,width] duration-500 ease-out"
+          className="pointer-events-none absolute top-1.5 bottom-1.5 rounded-full bg-navy/5 transition-[left,width] duration-500 ease-out"
           style={{ left: hoverBox.left, width: hoverBox.width }}
         />
       )}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute top-1.5 bottom-1.5 rounded-full bg-white/15 ring-1 ring-white/20 transition-[left,width] duration-700 ease-[cubic-bezier(.34,1.45,.64,1)]"
+        className="pointer-events-none absolute top-1.5 bottom-1.5 rounded-full bg-navy/10 ring-1 ring-navy/15 transition-[left,width] duration-700 ease-[cubic-bezier(.34,1.45,.64,1)]"
         style={{ left: box.left, width: box.width, boxShadow: '0 0 18px -4px rgba(150,255,220,0.45)' }}
       >
         <div className="absolute inset-x-[18%] -top-px h-[2px] rounded-full bg-[radial-gradient(closest-side,rgba(235,255,250,0.95),transparent)] blur-[0.5px]" />
@@ -88,7 +88,7 @@ export default function SpotlightNav({ links, mobile = false }) {
           onClick={() => setActive(i)}
           onMouseEnter={() => setHover(i)}
           className={`relative z-10 shrink-0 whitespace-nowrap rounded-full px-4 py-2 text-sm font-medium transition-colors duration-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-300 ${
-            i === active ? 'text-[#f6f7f6]' : 'text-[#8a8a94] hover:text-[#c9ccd4]'
+            i === active ? 'text-navy' : 'text-navy-soft hover:text-navy'
           }`}
         >
           {l.label}
