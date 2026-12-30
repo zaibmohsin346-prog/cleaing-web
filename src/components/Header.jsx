@@ -23,7 +23,7 @@ export default function Header() {
             onClick={() => setOpen(!open)}
             aria-expanded={open}
             aria-controls="mobile-menu"
-            className="grid h-11 w-11 place-items-center rounded-full bg-[#010008] text-white shadow-sm hover:bg-[#1c1a24] lg:hidden"
+            className="glow-frame grid h-11 w-11 place-items-center rounded-full bg-transparent text-navy lg:hidden"
           >
             <span className="sr-only">{open ? 'Close menu' : 'Open menu'}</span>
             <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
