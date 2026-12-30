@@ -21,12 +21,18 @@ export default function Hero() {
         </div>
 
         <div className="relative overflow-hidden rounded-3xl shadow-sm">
-          <img
-            src="/images/hero-window-cleaning.webp"
-            alt="A Casa Fresca Cleaning team member in an ice-blue polo shirt and black trousers washes floor-to-ceiling windows with a view of Dubai Marina"
-            width="1122"
-            height="1402"
-            fetchPriority="high"
+          <div className="absolute left-4 top-4 z-10 rounded-2xl bg-white/95 px-3 py-2 shadow-sm">
+            <img src="/images/logo-wide-clear.webp" alt="Casa Fresca Cleaning" className="h-10 w-auto sm:h-12" />
+          </div>
+          <video
+            src="/video/hero.mp4"
+            poster="/images/hero-window-cleaning.webp"
+            aria-label="Casa Fresca Cleaning team washing windows with a view of Dubai Marina"
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
             className="aspect-[4/5] w-full object-cover object-[center_30%]"
           />
         </div>
