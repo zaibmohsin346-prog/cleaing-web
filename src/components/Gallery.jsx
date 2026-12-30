@@ -21,7 +21,7 @@ export default function Gallery() {
         </SectionHeading>
         <div className="grid auto-rows-[160px] sm:auto-rows-[220px] grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {PHOTOS.map((p) => (
-            <figure key={p.src} className={`group relative overflow-hidden rounded-3xl bg-white ${p.wide ? 'sm:col-span-2 lg:row-span-2' : ''}`}>
+            <figure key={p.src} className={`glow-ring group relative overflow-hidden rounded-3xl bg-white ${p.wide ? 'sm:col-span-2 lg:row-span-2' : ''}`}>
               <img
                 src={`/images/${p.src}.webp`}
                 alt={p.alt}
