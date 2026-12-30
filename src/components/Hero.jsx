@@ -3,7 +3,7 @@ import WhatsAppButton from './WhatsAppButton'
 export default function Hero() {
   return (
     <section id="home" className="bg-transparent">
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 lg:grid-cols-2 lg:py-24">
+      <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 lg:py-24">
         <div>
           <p className="text-sm font-semibold uppercase tracking-widest text-sky">Elegant Way · Dubai</p>
           <h1 className="mt-3 !font-sans text-5xl font-extrabold uppercase leading-[0.95] tracking-tight text-navy sm:text-6xl lg:text-7xl">
@@ -20,22 +20,6 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="relative overflow-hidden rounded-3xl shadow-sm">
-          <div className="absolute left-4 top-4 z-10 rounded-2xl bg-white/95 px-3 py-2 shadow-sm">
-            <img src="/images/logo-wide-clear.webp" alt="Casa Fresca Cleaning" className="h-10 w-auto sm:h-12" />
-          </div>
-          <video
-            src="/video/hero.mp4"
-            poster="/images/hero-window-cleaning.webp"
-            aria-label="Casa Fresca Cleaning team washing windows with a view of Dubai Marina"
-            autoPlay
-            muted
-            loop
-            playsInline
-            preload="auto"
-            className="aspect-[4/5] w-full object-cover object-[center_30%]"
-          />
-        </div>
       </div>
     </section>
   )
