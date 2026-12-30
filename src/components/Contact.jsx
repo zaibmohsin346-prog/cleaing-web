@@ -14,7 +14,7 @@ export default function Contact() {
     { label: 'Contact us', detail: 'Send a quote request', href: '#quote' },
   ]
   return (
-    <section id="contact" className="bg-ice/60 py-6 sm:py-8">
+    <section id="contact" className="bg-transparent py-6 sm:py-8">
       <div className="mx-auto max-w-6xl px-5">
         <SectionHeading eyebrow="Contact us" title="We are here to help">
           Call, message or email us, or send a quote request and we will reply.

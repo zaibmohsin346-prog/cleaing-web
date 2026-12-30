@@ -35,7 +35,7 @@ const ICONS = {
 
 export default function Services() {
   return (
-    <section id="services" className="bg-white/70 py-6 sm:py-8">
+    <section id="services" className="bg-transparent py-6 sm:py-8">
       <div className="mx-auto max-w-6xl px-5">
         <SectionHeading eyebrow="Services" title="Cleaning for every space">
           Choose the service that fits your home or workplace. Every booking starts with a quote, so you know what to expect.

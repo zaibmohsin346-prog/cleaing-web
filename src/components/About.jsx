@@ -2,7 +2,7 @@ import SectionHeading from './SectionHeading'
 
 export default function About() {
   return (
-    <section id="about" className="bg-white/70 py-6 sm:py-8">
+    <section id="about" className="bg-transparent py-6 sm:py-8">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 lg:grid-cols-2">
         <div>
           <SectionHeading eyebrow="About us" title="Welcome to Casa Fresca" />

@@ -9,7 +9,7 @@ const POINTS = [
 
 export default function WhyChooseUs() {
   return (
-    <section className="bg-ice/60 py-6 sm:py-8">
+    <section className="bg-transparent py-6 sm:py-8">
       <div className="mx-auto max-w-6xl px-5">
         <SectionHeading eyebrow="Why choose us" title="Clean work, clearly delivered">
           We keep things simple: honest quotes, a reliable team, and a clean space you can enjoy.

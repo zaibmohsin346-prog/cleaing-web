@@ -8,7 +8,7 @@ const STEPS = [
 
 export default function HowItWorks() {
   return (
-    <section className="bg-white/70 py-6 sm:py-8">
+    <section className="bg-transparent py-6 sm:py-8">
       <div className="mx-auto max-w-6xl px-5">
         <SectionHeading eyebrow="How it works" title="Three simple steps" />
         <ol className="grid gap-8 md:grid-cols-3">

@@ -2,7 +2,7 @@ import WhatsAppButton from './WhatsAppButton'
 
 export default function Hero() {
   return (
-    <section id="home" className="bg-ice/60">
+    <section id="home" className="bg-transparent">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 lg:grid-cols-2 lg:py-24">
         <div>
           <p className="text-sm font-semibold uppercase tracking-widest text-sky">Elegant Way · Dubai</p>
