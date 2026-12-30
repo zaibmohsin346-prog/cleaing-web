@@ -5,8 +5,8 @@ export default function Hero() {
     <section id="home" className="bg-transparent">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 lg:py-24">
         <div className="glow-frame inline-block rounded-3xl px-6 py-5">
-          <p className="text-sm font-semibold uppercase tracking-widest text-sky">Elegant Way · Dubai</p>
-          <h1 className="mt-3 !font-sans text-5xl font-extrabold uppercase leading-[0.95] tracking-tight text-navy sm:text-6xl lg:text-7xl">
+          <p className="glow-frame inline-block rounded-full px-4 py-1.5 text-sm font-semibold uppercase tracking-widest text-sky">Elegant Way · Dubai</p>
+          <h1 className="glow-frame mt-3 inline-block rounded-2xl px-4 py-2 !font-sans text-5xl font-extrabold uppercase leading-[0.95] tracking-tight text-navy sm:text-6xl lg:text-7xl">
             A Fresher Home. <span className="text-sky">A Cleaner Dubai.</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-navy-soft">
