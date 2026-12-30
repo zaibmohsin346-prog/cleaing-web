@@ -40,5 +40,5 @@
   width: var(--button-width);
   height: var(--button-height);
   border-radius: var(--button-radius);
-  background: var(--button-fill);
+  background: transparent;
 }
