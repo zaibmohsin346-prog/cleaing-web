@@ -94,7 +94,7 @@ export default function QuoteForm() {
           </div>
         </div>
 
-        <form onSubmit={onSubmit} noValidate className="rounded-3xl bg-white p-6 shadow-sm sm:p-8 lg:col-span-3">
+        <form onSubmit={onSubmit} noValidate className="glow-ring rounded-3xl bg-white p-6 shadow-sm sm:p-8 lg:col-span-3">
           <div className="grid gap-5 sm:grid-cols-2">
             <div>
               <label htmlFor="name" className="block text-sm font-semibold text-navy">Full name *</label>

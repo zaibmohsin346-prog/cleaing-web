@@ -17,12 +17,14 @@ export default function About() {
             </p>
           </div>
         </div>
+        <div className="glow-ring relative rounded-3xl">
         <img
           src="/images/gallery-living-room.webp"
           alt="A bright Dubai living room with a view of the skyline, freshly cleaned"
           loading="lazy"
           className="aspect-[4/3] w-full rounded-3xl object-cover shadow-sm"
         />
+        </div>
       </div>
     </section>
   )

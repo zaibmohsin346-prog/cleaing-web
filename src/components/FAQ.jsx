@@ -17,7 +17,7 @@ export default function FAQ() {
         <SectionHeading eyebrow="FAQ" title="Questions and answers" />
         <div className="space-y-3">
           {FAQS.map((f) => (
-            <details key={f.q} className="group rounded-2xl border border-sky-100 bg-white p-5 open:shadow-sm">
+            <details key={f.q} className="glow-ring group rounded-2xl border border-sky-100 bg-white p-5 open:shadow-sm">
               <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold text-navy focus:outline-none focus-visible:underline">
                 {f.q}
                 <span aria-hidden="true" className="text-2xl font-light text-sky transition group-open:rotate-45">+</span>
