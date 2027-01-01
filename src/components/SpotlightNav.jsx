@@ -87,7 +87,7 @@ export default function SpotlightNav({ links, mobile = false }) {
           aria-current={i === active ? 'true' : undefined}
           onClick={() => setActive(i)}
           onMouseEnter={() => setHover(i)}
-          className={`relative z-10 shrink-0 whitespace-nowrap rounded-full px-4 py-2 text-sm font-medium transition-colors duration-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-300 ${
+          className={`relative z-10 shrink-0 whitespace-nowrap rounded-full px-4 py-2 text-base font-bold transition-colors duration-500 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-300 ${
             i === active ? 'text-navy' : 'text-navy-soft hover:text-navy'
           }`}
         >

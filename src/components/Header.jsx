@@ -7,9 +7,9 @@ export default function Header() {
   const [open, setOpen] = useState(false)
   return (
     <header className="sticky top-0 z-40 bg-transparent">
-      <nav aria-label="Main" className="mx-auto flex min-h-14 max-w-6xl items-center justify-between px-4 py-1.5 sm:min-h-16 sm:py-2">
+      <nav aria-label="Main" className="mx-auto flex min-h-20 max-w-6xl items-center justify-between px-4 py-2 sm:min-h-24 sm:py-3">
         <a href="#home" className="glow-frame flex items-center rounded-2xl px-2 py-0.5" aria-label={`${BUSINESS.name}, home`}>
-          <img src="/images/logo-wide-clear.webp" alt={`${BUSINESS.name}, Elegant Way`} width="1200" height="296" className="h-auto w-40 max-w-none sm:w-52" />
+          <img src="/images/logo-wide-clear.webp" alt={`${BUSINESS.name}, Elegant Way`} width="1200" height="296" className="h-auto w-60 max-w-none sm:w-72" />
         </a>
 
         <SpotlightNav links={NAV_LINKS} />
@@ -23,7 +23,7 @@ export default function Header() {
             onClick={() => setOpen(!open)}
             aria-expanded={open}
             aria-controls="mobile-menu"
-            className="glow-frame grid h-9 w-9 place-items-center rounded-full bg-transparent text-navy lg:hidden"
+            className="glow-frame grid h-11 w-11 place-items-center rounded-full bg-transparent text-navy lg:hidden"
           >
             <span className="sr-only">{open ? 'Close menu' : 'Open menu'}</span>
             <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
