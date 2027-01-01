@@ -1,13 +1,51 @@
+import { useEffect, useState } from 'react'
 import WhatsAppButton from './WhatsAppButton'
+
+const PARTS = [
+  { text: 'A Fresher Home. ', className: '' },
+  { text: 'A Cleaner Dubai.', className: 'text-sky' },
+]
+const TOTAL = PARTS.reduce((n, p) => n + p.text.length, 0)
+
+function TypedText() {
+  const [count, setCount] = useState(0)
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setCount(TOTAL)
+      return
+    }
+    if (count >= TOTAL) return
+    const t = setTimeout(() => setCount((c) => c + 1), 55)
+    return () => clearTimeout(t)
+  }, [count])
+
+  let left = count
+  const done = count >= TOTAL
+  return (
+    <>
+      {PARTS.map((p, i) => {
+        const take = Math.max(0, Math.min(p.text.length, left))
+        left -= p.text.length
+        return take > 0 ? <span key={i} className={p.className}>{p.text.slice(0, take)}</span> : null
+      })}
+      <span
+        className={`ml-1 inline-block h-[0.9em] w-[3px] translate-y-[0.1em] bg-sky align-middle ${done ? 'animate-pulse' : ''}`}
+        aria-hidden="true"
+      />
+    </>
+  )
+}
 
 export default function Hero() {
   return (
-    <section id="home" className="bg-transparent">
-      <div className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 lg:py-24">
-        <div className="glow-frame inline-block rounded-3xl px-6 py-5">
+    <section id="home" className="relative flex min-h-[calc(100svh-5rem)] w-full items-center bg-transparent">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-0 bg-[radial-gradient(ellipse_at_30%_50%,rgba(255,244,220,0.18),transparent_60%),radial-gradient(ellipse_at_85%_15%,rgba(255,255,255,0.12),transparent_50%),linear-gradient(to_bottom,rgba(0,0,0,0.06),rgba(0,0,0,0.28))]" />
+      <div className="mx-auto grid w-full max-w-6xl items-center gap-12 px-5 py-16 lg:py-24">
+        <div className="glow-frame w-fit max-w-[36rem] rounded-3xl px-6 py-5">
           <p className="glow-frame inline-block rounded-full px-4 py-1.5 text-sm font-semibold uppercase tracking-widest text-sky">Elegant Way · Dubai</p>
           <h1 className="glow-frame mt-3 inline-block rounded-2xl px-4 py-2 !font-sans text-5xl font-extrabold uppercase leading-[0.95] tracking-tight text-navy sm:text-6xl lg:text-7xl">
-            A Fresher Home. <span className="text-sky">A Cleaner Dubai.</span>
+            <span aria-hidden="true"><TypedText /></span>
+            <span className="sr-only">A Fresher Home. A Cleaner Dubai.</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-navy-soft">
             Casa Fresca Cleaning provides careful, professional cleaning for apartments, villas, offices and move-in or move-out homes across Dubai.
