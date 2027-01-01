@@ -6,7 +6,7 @@ import SpotlightNav from './SpotlightNav'
 export default function Header() {
   const [open, setOpen] = useState(false)
   return (
-    <header className="sticky top-0 z-40 border-b border-sky-100 bg-white/95 backdrop-blur">
+    <header className="sticky top-0 z-40 bg-transparent">
       <nav aria-label="Main" className="mx-auto flex min-h-14 max-w-6xl items-center justify-between px-4 py-1.5 sm:min-h-16 sm:py-2">
         <a href="#home" className="glow-frame flex items-center rounded-2xl px-2 py-0.5" aria-label={`${BUSINESS.name}, home`}>
           <img src="/images/logo-wide-clear.webp" alt={`${BUSINESS.name}, Elegant Way`} width="1200" height="296" className="h-auto w-40 max-w-none sm:w-52" />

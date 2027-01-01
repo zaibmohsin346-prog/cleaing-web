@@ -63,8 +63,8 @@ export default function Hero() {
   }, [])
   return (
     <section ref={ref} id="home" className="relative flex min-h-[calc(100svh-5rem)] w-full items-center bg-transparent">
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 backdrop-blur-[4px] [mask-image:radial-gradient(ellipse_at_30%_50%,transparent_28%,black_75%),linear-gradient(to_bottom,black_70%,transparent_100%)] [mask-composite:intersect] [-webkit-mask-image:radial-gradient(ellipse_at_30%_50%,transparent_28%,black_75%),linear-gradient(to_bottom,black_70%,transparent_100%)] [-webkit-mask-composite:source-in]" />
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-0 bg-[radial-gradient(ellipse_at_30%_50%,rgba(255,244,220,0.18),transparent_60%),radial-gradient(ellipse_at_85%_15%,rgba(255,255,255,0.12),transparent_50%),linear-gradient(to_bottom,rgba(0,0,0,0.06),rgba(0,0,0,0.28)_70%,rgba(0,0,0,0)_100%)]" />
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 backdrop-blur-[4px] [mask-image:radial-gradient(ellipse_at_30%_50%,transparent_28%,black_75%),linear-gradient(to_bottom,transparent_0%,black_25%,black_70%,transparent_100%)] [mask-composite:intersect] [-webkit-mask-image:radial-gradient(ellipse_at_30%_50%,transparent_28%,black_75%),linear-gradient(to_bottom,transparent_0%,black_25%,black_70%,transparent_100%)] [-webkit-mask-composite:source-in]" />
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-0 bg-[radial-gradient(ellipse_at_30%_50%,rgba(255,244,220,0.18),transparent_60%),radial-gradient(ellipse_at_85%_15%,rgba(255,255,255,0.12),transparent_50%),linear-gradient(to_bottom,rgba(0,0,0,0)_0%,rgba(0,0,0,0.06)_25%,rgba(0,0,0,0.28)_70%,rgba(0,0,0,0)_100%)]" />
       <div className="mx-auto grid w-full max-w-6xl items-center gap-12 px-5 py-16 lg:py-24">
         <div className="glow-frame w-fit max-w-[36rem] rounded-3xl px-6 py-5">
           <p data-explode="-1" className="glow-frame inline-block rounded-full px-4 py-1.5 text-sm font-semibold uppercase tracking-widest text-sky">Elegant Way · Dubai</p>
