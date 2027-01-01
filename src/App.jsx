@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
 import About from './components/About'
 import Contact from './components/Contact'
 import FAQ from './components/FAQ'
@@ -15,10 +15,34 @@ import { initReveal } from './lib/reveal'
 
 export default function App() {
   useEffect(() => initReveal(), [])
+  const camRef = useRef(null)
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    let frame = 0
+    const update = () => {
+      frame = 0
+      const el = camRef.current
+      if (!el) return
+      const y = window.scrollY
+      const zoom = 1 + Math.min(y / 2400, 0.14)
+      const drift = Math.min(y / 30, 60)
+      el.style.transform = `translate3d(0, ${-drift}px, 0) scale(${zoom})`
+    }
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(update)
+    }
+    update()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      if (frame) cancelAnimationFrame(frame)
+    }
+  }, [])
   return (
     <>
       <video
-        className="fixed inset-0 -z-10 h-full w-full object-cover"
+        ref={camRef}
+        className="fixed inset-0 -z-10 h-full w-full object-cover will-change-transform"
         src="/video/hero.mp4"
         poster="/images/hero-window-cleaning.webp"
         autoPlay
