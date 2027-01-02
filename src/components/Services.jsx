@@ -40,11 +40,11 @@ export default function Services() {
         <SectionHeading eyebrow="Services" title="Cleaning for every space">
           Choose the service that fits your home or workplace. Every booking starts with a quote, so you know what to expect.
         </SectionHeading>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid auto-rows-auto gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {SERVICES.map((s, i) => (
             <article
               key={s.title}
-              className="glow-ring group relative isolate flex min-h-[200px] sm:min-h-[260px] flex-col justify-between overflow-hidden rounded-3xl bg-[#010008] p-5 sm:p-7 text-white shadow-sm transition duration-500 hover:-translate-y-1 hover:shadow-md"
+              className={`glow-ring group relative isolate flex flex-col justify-between overflow-hidden rounded-3xl min-h-[260px] sm:min-h-[300px] ${i === 0 ? 'sm:col-span-2 lg:col-span-2 lg:row-span-2 lg:min-h-[620px]' : ''} bg-[#010008] p-5 sm:p-7 text-white shadow-sm transition duration-500 hover:-translate-y-1 hover:shadow-md`}
             >
               {s.img && (
                 <img
