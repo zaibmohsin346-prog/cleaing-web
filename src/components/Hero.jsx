@@ -44,11 +44,11 @@ export default function Hero() {
       <div className="mx-auto grid w-full max-w-6xl items-center gap-12 px-5 py-16 lg:py-24">
         <div className="glow-frame w-fit max-w-[36rem] rounded-3xl px-6 py-5">
           <p className="glow-frame inline-block rounded-full px-4 py-1.5 text-sm font-semibold uppercase tracking-widest text-sky">Elegant Way · Dubai</p>
-          <h1 className="glow-frame mt-3 inline-block rounded-2xl px-4 py-2 !font-sans text-5xl font-extrabold uppercase leading-[0.95] tracking-tight text-navy sm:text-6xl lg:text-7xl">
+          <h1 className="glow-frame mt-3 inline-block rounded-2xl px-4 py-2 !font-sans text-5xl font-extrabold uppercase leading-[0.95] tracking-[-0.03em] text-navy sm:text-6xl lg:text-7xl">
             <span aria-hidden="true"><TypedText /></span>
             <span className="sr-only">A Fresher Home. A Cleaner Dubai.</span>
           </h1>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-navy-soft">
+          <p className="mt-6 max-w-lg text-lg leading-relaxed text-navy-soft lg:text-xl">
             Casa Fresca Cleaning provides careful, professional cleaning for apartments, villas, offices and move-in or move-out homes across Dubai.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
