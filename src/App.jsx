@@ -9,6 +9,7 @@ import Header from './components/Header'
 import Hero from './components/Hero'
 import HowItWorks from './components/HowItWorks'
 import QuoteForm from './components/QuoteForm'
+import Reviews from './components/Reviews'
 import Services from './components/Services'
 import WhyChooseUs from './components/WhyChooseUs'
 import { initReveal } from './lib/reveal'
@@ -63,6 +64,7 @@ export default function App() {
         <WhyChooseUs />
         <HowItWorks />
         <Gallery />
+        <Reviews />
         <About />
         <QuoteForm />
         <FAQ />
