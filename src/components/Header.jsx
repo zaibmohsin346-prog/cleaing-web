@@ -9,7 +9,7 @@ export default function Header() {
     <header className="sticky top-0 z-40 bg-transparent">
       <nav aria-label="Main" className="mx-auto flex min-h-20 max-w-6xl items-center justify-between px-4 py-2 sm:min-h-24 sm:py-3">
         <a href="#home" className="glow-frame flex items-center rounded-2xl px-2 py-0.5" aria-label={`${BUSINESS.name}, home`}>
-          <img src="/images/logo-wide-clear.webp" alt={`${BUSINESS.name}, Elegant Way`} width="1200" height="296" className="h-auto w-60 max-w-none sm:w-72" />
+          <img src="/images/logo-wide-clear.webp" alt={`${BUSINESS.name}, Elegant Way`} width="1200" height="296" className="h-auto w-60 max-w-none sm:w-72 [filter:drop-shadow(0_0_0.7px_#0b5ea8)_drop-shadow(0_0_0.7px_#0b5ea8)_drop-shadow(0_0_0.4px_#0b5ea8)]" />
         </a>
 
         <SpotlightNav links={NAV_LINKS} />
